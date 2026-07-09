@@ -1,6 +1,6 @@
 <script setup>
 const stats = [
-  { value: '5+', label: 'Years of Experience' },
+  { value: '6+', label: 'Years of Experience' },
   { value: '3', label: 'Companies Shipped Production Systems For' },
   { value: '2', label: 'Healthcare Systems Currently in Production' },
 ]

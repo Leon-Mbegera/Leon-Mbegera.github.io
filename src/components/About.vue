@@ -21,7 +21,7 @@ const education = [
 
     <div class="mt-4 grid grid-cols-1 gap-12 md:grid-cols-5">
       <p class="text-lg leading-relaxed text-(--color-text) md:col-span-3">
-        I'm a full-stack software engineer based in Nairobi with 5 years of
+        I'm a full-stack software engineer based in Nairobi with 6+ years of
         experience, proficient in JavaScript, Ruby, Java, and their associated
         frameworks and technologies. I'm adaptable, language-agnostic, and
         adept at quickly mastering new languages or frameworks as needed.
